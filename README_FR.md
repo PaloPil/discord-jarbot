@@ -6,7 +6,7 @@
 
 C'est un projet en développement et si vous voulez ajouter un commande, n'hésitez pas à faire une pull request!
 
-Vous trouverz toutes les informations nécessaires pour créer vos commandes dans notre [**Guide**](/Guide/) _(Disponible en [français](/Guide/fr/) et en [anglais](/Guide/en/))_.
+Vous trouverez toutes les informations nécessaires pour créer vos commandes dans notre [**Guide**](/Guide/) _(Disponible en [français](/Guide/fr/) et en [anglais](/Guide/en/))_.
 
 # Build
 
